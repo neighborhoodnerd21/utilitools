@@ -1,0 +1,11 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Quick Copy
+Comment=Tool for quick pasting IRACS group notes
+Exec=/usr/bin/python3 /home/britt/opt/quick_copy/quick_copy.py
+Path=/home/britt/opt/quick_copy/
+Icon=/home/britt/opt/quick_copy/quick_copy.svg
+Terminal=false
+Categories=Utility;
+StartupWMClass=Tk
